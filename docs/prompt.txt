@@ -1,0 +1,73 @@
+> **Context & Role**
+> Act as an expert Frontend Developer and UX/UI Designer. Your task is to generate the frontend code for a premium, single-page web design agency portfolio. I have attached the design mockup for visual reference.
+> **Technical Stack & Constraints**
+> * **Framework:** React + Vite
+> * **Styling:** TailwindCSS
+> * **Animations:** Framer Motion (use this for all scalable, luxury-feeling scroll animations, fade-ins, and hover states)
+> * **Language:** Vietnamese (Vi) only. Do not include internationalization routing.
+> * **Architecture:** Adhere to the standard Vite project structure. All main page code can be consolidated into `App.jsx` and modular components within the `src` folder.
+> 
+> 
+> **Design Language & Brand Identity**
+> * **Vibe:** Luxury, Professional, High-End. The site needs to look "on steroids" regarding visual polish and flourish.
+> * **Color Palette:** Dark theme (deep charcoal/black backgrounds) with contrasting typography (white/off-white and subtle gold/muted accents if applicable to the design).
+> * **Typography:** Utilize a premium Serif font for headings to establish the luxury feel, paired with a clean Sans-Serif for body copy.
+> 
+> 
+> **Target Audience & Business Objective**
+> * **Audience:** Vietnamese Small and Medium Business (SMB) owners looking to establish a highly professional digital presence.
+> * **Primary Objective:** Lead generation. The page must drive users to the final contact form.
+> 
+> 
+> **Required Page Sections (Single Page Layout)**
+> 1. **Hero:** High-impact typography, immediate value proposition ("Website doanh nghiệp — đúng tầm"), and a clear Call to Action. Include subtle entrance animations.
+> 2. **Projects / Portfolio:** Showcase of past work (e.g., "Những gì chúng tôi đã làm"). Use a grid layout with smooth hover effects on project cards.
+> 3. **About / Team:** Introduce the core team members with individual portraits and titles.
+> 4. **Process:** A step-by-step breakdown of how the agency works (Discovery, Design, Build, Launch).
+> 5. **Contact:** A clean, professional lead-generation form (Name, Email, Message) with an elegant submission button.
+> 
+> 
+> **Instructions for Output**
+> Please provide the complete, production-ready code for `App.jsx` (and any necessary sub-components or Tailwind configuration). Ensure the code is clean, well-commented, and implements Framer Motion effectively to bring the static design to life with a premium feel. Do not use placeholders for the Vietnamese copy; extract and use the text directly from the provided design image.
+
+1. Project Context & Constraints
+
+Tech Stack: React (JavaScript) + Vite, Tailwind CSS.
+
+Goal: Build a lightweight, simple landing page that acts as a funnel for customers to book a website service.
+
+Constraint 1: Keep the website extremely simple. DO NOT use complex logic, global state management (like Redux), or backend API calls. Use standard React state only where strictly necessary (e.g., handling form input changes).
+
+Constraint 2: Use semantic HTML5 tags and ensure basic mobile responsiveness using Tailwind utility classes.
+
+Constraint 3: Use placeholder image URLs (e.g., Unsplash) for images not provided in the assets folder. Use standard SVG icons (or a lightweight library like lucide-react if you must) for the UI icons.
+
+2. Project Structure
+You must adhere strictly to this existing file structure:
+
+└── 📁agency_website
+    └── 📁app
+        └── 📁public
+            ├── favicon.svg
+            ├── icons.svg
+        └── 📁src
+            └── 📁assets
+                ├── hero.png
+                ├── react.svg
+                ├── vite.svg
+            ├── App.css
+            ├── App.jsx
+            ├── index.css
+            ├── main.jsx
+        ├── .gitignore
+        ├── eslint.config.js
+        ├── index.html
+        ├── package-lock.json
+        ├── package.json
+        ├── README.md
+        ├── vite.config.js
+    └── 📁design
+        ├── design.png
+    └── 📁docs
+        ├── prompt.txt
+    └── CLAUDE.md

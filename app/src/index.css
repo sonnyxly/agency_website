@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ */
+/*  Design tokens — Tailwind v4 theme                                  */
+/*  Custom colors become utilities: bg-ink, text-cream, border-line…   */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* Warm dark-luxury palette */
+  --color-ink: #15110d; /* page background — warm near-black   */
+  --color-ink-soft: #1b1712; /* slightly raised background blocks    */
+  --color-surface: #211c16; /* cards / inputs                       */
+  --color-surface-2: #2a241d; /* hover / nested surfaces              */
+  --color-cream: #f4eee4; /* primary text + headings              */
+  --color-muted: #a39a8c; /* body / secondary text                */
+  --color-faint: #6f675c; /* eyebrows / captions                  */
+  --color-clay: #e0936b; /* accent — CTA, links, hero square     */
+  --color-clay-soft: #eab392; /* lighter accent for hovers            */
+  --color-line: rgba(244, 238, 228, 0.1); /* hairline borders */
+  --color-line-strong: rgba(244, 238, 228, 0.18);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Base resets                                                        */
+/* ------------------------------------------------------------------ */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ink);
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Honour users who prefer no motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::selection {
+  background: var(--color-clay);
+  color: var(--color-ink);
+}
+
+/* Accent-tinted scrollbar (subtle luxury touch) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-2);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-faint);
+}
